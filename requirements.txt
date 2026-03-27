@@ -1,0 +1,7 @@
+PyQt5
+opencv-python
+tensorflow>=2.8.0,<2.13.0
+numpy
+pandas
+openpyxl
+pillow
